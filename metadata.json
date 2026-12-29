@@ -1,0 +1,6 @@
+{
+  "name": "Sécurité & Cryptographie — Cours Bilingue FR/AR",
+  "description": "Support de cours interactif et bilingue (Français / Arabe) en sécurité informatique et cryptographie : explications détaillées, analogies, diagrammes Mermaid, visualisations interactives, suivi de progression et mémorisation par répétition espacée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
